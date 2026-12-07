@@ -1,0 +1,26 @@
+[Unit]
+Description=Efe relay (remote access, end to end)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=efe
+Group=efe
+# --join-token-file: only Efe apps with your join password may connect (README, step 3).
+# --cert/--key: the relay's own name only (README, step 4); devices get their own.
+ExecStart=/usr/local/bin/efe-relay --base remote.example.com --tls 0.0.0.0:443 --http 0.0.0.0:80 --cert /etc/letsencrypt/live/remote.example.com/fullchain.pem --key /etc/letsencrypt/live/remote.example.com/privkey.pem --acme-webroot /var/lib/efe/acme --secrets /var/lib/efe/devices.json --join-token-file /etc/efe-relay/join-token
+# Ports 443 and 80 without running as root.
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+Restart=always
+RestartSec=2
+LimitNOFILE=65535
+# Hardening: it only needs its own data folder, its certificate and the network.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/efe
+
+[Install]
+WantedBy=multi-user.target

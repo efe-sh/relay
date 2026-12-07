@@ -1,0 +1,43 @@
+Efe Relay License
+
+Copyright (c) 2026 Hunters AI, Inc. All rights reserved.
+
+This license covers the efe-relay program as published in this repository's releases
+(the "Software"), together with the documentation and example files in this repository.
+
+1. Use. You may download, install and run the Software, free of charge, on servers you
+   or your organization control, to provide remote access to Efe for yourself, your
+   organization and the people you allow to use it. You may use the example files and
+   documentation for that purpose, and change the example files.
+
+2. Restrictions. You may not:
+   a) modify, decompile, disassemble or reverse engineer the Software, except to the
+      extent applicable law expressly allows it despite this restriction;
+   b) sell, rent, lease or sublicense the Software, or offer it, alone or as part of
+      another product, as a hosted or managed service to third parties for a fee;
+   c) distribute the Software to third parties other than by pointing them to this
+      repository;
+   d) remove or change any copyright or license notice in the Software or this
+      repository.
+
+3. Ownership. The Software is licensed, not sold. Hunters AI, Inc. keeps all rights not
+   expressly granted here, including all rights to the Software's source code and to
+   the Efe name.
+
+4. Termination. This license ends automatically if you break its terms. You must then
+   stop using the Software and delete your copies.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+6. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL HUNTERS
+   AI, INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. Law. This license is governed by the laws of the State of Delaware, USA.
+
+Questions, or a license for other uses: enterprise@efe.sh.
+
+Third-party components included in the Software are listed with their licenses in
+THIRD-PARTY-NOTICES.
